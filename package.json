@@ -1,26 +1,34 @@
 {
-  "name": "imageresizer",
-  "productName": "ImageResizerWithSharp.js",
+  "name": "hashapp",
+  "productName": "Hashing App",
   "version": "1.0.0",
-  "description": "App to resize image dimensions",
+  "description": "App to Hash a text ",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "nodemon --watch . --ext js,html,css --exec electron .",
+    "build": "electron-builder"
   },
-  "build": {
-    "appId": "com.eyp.imageresizer",
-    "productName": "Image Resizer"
+    "build": {
+      "appId": "com.eyp.hashapp",
+      "productName": "Hashing App",
+      "asar": true,
+      "files": [
+        "**/*"
+      ],
+      "mac": {
+        "target": "dmg"
+      },
+      "directories": {
+        "output": "dist"
+      }
   },
   "author": "Eyp",
   "license": "MIT",
   "dependencies": {
-    "electron": "^38.1.2",
-    "firstapp": "^0.0.1",
-    "resize-img": "^2.0.0",
-    "toastify": "^2.0.1",
-    "toastify-js": "^1.12.0"
   },
   "devDependencies": {
-    "electron-builder": "^26.0.12"
+    "electron-builder": "^26.0.12",
+    "nodemon": "^3.1.11",
+    "electron": "^38.1.2"
   }
 }

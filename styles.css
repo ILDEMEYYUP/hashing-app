@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.box {
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  align-items: center;
+  gap: 6px;
+}
+
+.box label {
+    color: #fff;
+    font-size: 14px;
+}
+
+.box input, .box .output {
+  background: #e0e0e0;
+  padding: 8px;
+  border-radius: 6px;
+
+  word-break: break-all;     /* hash için şart */
+  white-space: normal;      /* satır atlasın */
+  overflow-wrap: anywhere;  /* modern tarayıcılar */
+}
+
+.box .output {
+    flex: 1;
+    min-height: 40px;
+}
+
+
+.copy-btn {
+  cursor: pointer;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #ccc;
+}
+
+.copy-btn:hover {
+  background: #bbb;
+}

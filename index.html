@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>HASHING APP</title>
+</head>
+<body>
+    <div class="container">
+
+        <div class="box">
+            <label>Enter a input</label>
+            <input type="text" id="input-box" placeholder="Enter a text to hash it ">
+        </div>
+        <div class="box">
+            <label>SHA-1</label>
+            <div class="output" id="SHA-1-box" ></div>
+            <button class="copy-btn" data-target="SHA-1-box">📋</button>
+        </div>
+
+        <div class="box">
+            <label>SHA-256</label>
+            <div class="output" id="SHA-256-box"></div>
+            <button class="copy-btn" data-target="SHA-256-box">📋</button>
+        </div>
+
+        <div class="box">
+            <label>SHA-512</label>
+            <div class="output" id="SHA-512-box"></div>
+            <button class="copy-btn" data-target="SHA-512-box">📋</button>
+        </div>
+
+    </div>
+    
+</body>
+<script src="renderer/JS/renderer.js"></script>
+</html>
